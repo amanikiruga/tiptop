@@ -81,7 +81,7 @@ def detect_and_translate(
         model=model_id,
         contents=[image, prompt],
         config=types.GenerateContentConfig(
-            temperature=temperature, thinking_config=types.ThinkingConfig(thinking_budget=0)
+            temperature=temperature, thinking_config=types.ThinkingConfig(thinking_budget=-1)
         ),
     )
     return _parse_response(response.text)
@@ -114,7 +114,7 @@ async def detect_and_translate_async(
         model=model_id,
         contents=[image, prompt],
         config=types.GenerateContentConfig(
-            temperature=temperature, thinking_config=types.ThinkingConfig(thinking_budget=0)
+            temperature=temperature, thinking_config=types.ThinkingConfig(thinking_budget=-1)
         ),
     )
     return _parse_response(response.text)
