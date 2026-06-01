@@ -58,6 +58,6 @@ perception:
   # Perception hyperparameters
   depth_trunc_m: 5.0             # Depth truncation threshold in meters
   voxel_downsample_size: 0.0075  # Point cloud downsampling in meters before feeding into M2T2
-  contact_threshold_m: 0.02      # Grasp-object association distance threshold (raised 0.01->0.02: associate more M2T2 grasps per object, esp. small ones)
+  contact_threshold_m: 0.02      # Grasp-object association distance threshold (0.02: original 6/10 sample used this; 0.01 sampled 5/10 twice)
   mask_erosion_pixels: 3         # Pixels to erode segmentation masks to reduce noise
 
