@@ -2,7 +2,7 @@
 
 # == Robot connection and control ==
 robot:
-  type: fr3_robotiq
+  type: panda
   dof: 7
 
   # IP address or hostname of the workstation running the Bamboo controller (directly networked to robot)
